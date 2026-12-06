@@ -1,0 +1,4 @@
+Tools I used for this project -
+FastQC, MultiQC, fastp, HISAT2, samtools, featureCounts, DESeq2, ggplot2, pheatmap, clusterProfiler
+Genome - GRCh38, Annotation - GENCODE v44
+R - 4.5.2, clusterProfiler - 4.18.4

@@ -1,0 +1,15 @@
+Status	/home/sonu/RNASeq_Project/Results/Aligned/SRR31307051_sorted.bam	/home/sonu/RNASeq_Project/Results/Aligned/SRR31307052_sorted.bam	/home/sonu/RNASeq_Project/Results/Aligned/SRR31307053_sorted.bam	/home/sonu/RNASeq_Project/Results/Aligned/SRR31307054_sorted.bam	/home/sonu/RNASeq_Project/Results/Aligned/SRR31307055_sorted.bam	/home/sonu/RNASeq_Project/Results/Aligned/SRR31307056_sorted.bam
+Assigned	22757635	24315739	28028223	27761108	32111200	22384459
+Unassigned_Unmapped	49927	61313	69100	76551	72488	63708
+Unassigned_Read_Type	0	0	0	0	0	0
+Unassigned_Singleton	0	0	0	0	0	0
+Unassigned_MappingQuality	0	0	0	0	0	0
+Unassigned_Chimera	0	0	0	0	0	0
+Unassigned_FragmentLength	0	0	0	0	0	0
+Unassigned_Duplicate	0	0	0	0	0	0
+Unassigned_MultiMapping	2860229	3225187	3502995	3862958	4648616	2920462
+Unassigned_Secondary	0	0	0	0	0	0
+Unassigned_NonSplit	0	0	0	0	0	0
+Unassigned_NoFeatures	4836476	4666148	4790006	7685575	5560182	4493003
+Unassigned_Overlapping_Length	0	0	0	0	0	0
+Unassigned_Ambiguity	2009284	2191362	2411388	2353932	2515422	1930114

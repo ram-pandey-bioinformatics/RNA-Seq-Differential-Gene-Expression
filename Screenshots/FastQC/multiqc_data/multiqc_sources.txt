@@ -1,0 +1,13 @@
+Module	Section	Sample Name	Source
+FastQC	all_sections	SRR31307051_1	/home/sonu/RNASeq_Project/Results/FastQC/SRR31307051_1_fastqc.zip
+FastQC	all_sections	SRR31307051_2	/home/sonu/RNASeq_Project/Results/FastQC/SRR31307051_2_fastqc.zip
+FastQC	all_sections	SRR31307052_1	/home/sonu/RNASeq_Project/Results/FastQC/SRR31307052_1_fastqc.zip
+FastQC	all_sections	SRR31307052_2	/home/sonu/RNASeq_Project/Results/FastQC/SRR31307052_2_fastqc.zip
+FastQC	all_sections	SRR31307053_1	/home/sonu/RNASeq_Project/Results/FastQC/SRR31307053_1_fastqc.zip
+FastQC	all_sections	SRR31307053_2	/home/sonu/RNASeq_Project/Results/FastQC/SRR31307053_2_fastqc.zip
+FastQC	all_sections	SRR31307054_1	/home/sonu/RNASeq_Project/Results/FastQC/SRR31307054_1_fastqc.zip
+FastQC	all_sections	SRR31307054_2	/home/sonu/RNASeq_Project/Results/FastQC/SRR31307054_2_fastqc.zip
+FastQC	all_sections	SRR31307055_1	/home/sonu/RNASeq_Project/Results/FastQC/SRR31307055_1_fastqc.zip
+FastQC	all_sections	SRR31307055_2	/home/sonu/RNASeq_Project/Results/FastQC/SRR31307055_2_fastqc.zip
+FastQC	all_sections	SRR31307056_1	/home/sonu/RNASeq_Project/Results/FastQC/SRR31307056_1_fastqc.zip
+FastQC	all_sections	SRR31307056_2	/home/sonu/RNASeq_Project/Results/FastQC/SRR31307056_2_fastqc.zip

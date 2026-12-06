@@ -1,0 +1,11 @@
+Data/
+Genome/
+Results/Aligned/
+Results/Trimmed/
+Results/FastQC/multiqc_data/
+*.sam
+*.bam
+*.bai
+*.fastq.gz
+*.ht2
+*.gtf

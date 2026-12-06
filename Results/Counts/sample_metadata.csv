@@ -1,0 +1,7 @@
+Sample,SRA,GEO,Group,Description
+S1,SRR31307056,GSM8624095,Control,Transfection reagent only
+S2,SRR31307053,GSM8624098,Control,Transfection reagent only
+S3,SRR31307055,GSM8624096,Treatment,siANLN transfected
+S4,SRR31307054,GSM8624097,Treatment,siANLN transfected
+S5,SRR31307052,GSM8624099,Treatment,siFAM111B transfected
+S6,SRR31307051,GSM8624100,Treatment,siFAM111B transfected
